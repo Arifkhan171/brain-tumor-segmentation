@@ -34,7 +34,7 @@
 
 *NeuroAI* is a clinical-grade AI system that takes raw brain MRI scans as input and delivers complete tumour analysis — segmentation, habitat mapping, grade prediction, radiomic feature extraction, and longitudinal comparison — all through an automated pipeline powered by a 3-model deep learning ensemble.
 
-Built as a Final Year Project at *University of Loralai*, this system demonstrates production-level medical AI engineering using state-of-the-art architectures trained on the BraTS 2020 challenge dataset.
+Built as a Final Year Project at *University of Loralai*, built by a team of 3 led by Arif Khan (Team Lead), this system demonstrates medical AI engineering using state-of-the-art architectures trained on the BraTS 2020 challenge dataset.
 
 ---
 
@@ -252,11 +252,11 @@ streamlit run app.py
 
 ## 🔒 Repository Access
 
-This is a *private repository*.
+This repository is public. For questions or collaboration:
 
-[![Email](https://img.shields.io/badge/Request_Access-arif.cs.bs%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arif.cs.bs@gmail.com)
+[![Email](https://img.shields.io/badge/Contact-arifeng171%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arifeng171@gmail.com)
 &nbsp;
-[![LinkedIn](https://img.shields.io/badge/Connect-Arif_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arif-khan-71a711376)
+[![LinkedIn](https://img.shields.io/badge/Connect-Arif_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arif-khan-ai-engineer)
 
 ---
 
